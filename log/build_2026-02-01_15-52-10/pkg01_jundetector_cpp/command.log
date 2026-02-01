@@ -1,0 +1,4 @@
+Invoking command in '/home/love/workspace/detector/build/pkg01_jundetector_cpp': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/love/workspace/detector/build/pkg01_jundetector_cpp -- -j16 -l16
+Invoked command in '/home/love/workspace/detector/build/pkg01_jundetector_cpp' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/love/workspace/detector/build/pkg01_jundetector_cpp -- -j16 -l16
+Invoking command in '/home/love/workspace/detector/build/pkg01_jundetector_cpp': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/love/workspace/detector/build/pkg01_jundetector_cpp
+Invoked command in '/home/love/workspace/detector/build/pkg01_jundetector_cpp' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/love/workspace/detector/build/pkg01_jundetector_cpp
